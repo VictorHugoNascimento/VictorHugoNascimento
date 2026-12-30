@@ -11,7 +11,7 @@ Aqui você encontrará meus projetos de estudos, exercícios de lógica e minha 
 <br>
 
 📬 **Vamos nos conectar?** <br>
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/victor-nascimento-552aa5192/)
+[![LinkedIn]](https://www.linkedin.com/in/victor-nascimento-552aa5192/)
 
 ---
 
